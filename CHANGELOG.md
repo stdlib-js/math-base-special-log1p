@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-27)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17785](https://github.com/stdlib-js/stdlib/issues/17785)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - **fix:** correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786) _(by Dhruv Sengar)_
 -   [`2b568bd`](https://github.com/stdlib-js/stdlib/commit/2b568bd727177f95feae9cd3f940084030631b50) - **build:** compile C++ Boost benchmarks with C++14 [(#16556)](https://github.com/stdlib-js/stdlib/pull/16556) _(by Mara Averick)_
 -   [`c568729`](https://github.com/stdlib-js/stdlib/commit/c568729af2a4908e564647f15cadccc8ad62f59b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`e67a5aa`](https://github.com/stdlib-js/stdlib/commit/e67a5aad659d8f6623e4ab8ac94687a8586ea83a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -31,10 +54,11 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Arjan-P
 -   Athan Reines
+-   Dhruv Sengar
 -   Karan Anand
 -   Mara Averick
 -   Philipp Burckhardt
